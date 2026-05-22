@@ -1,0 +1,96 @@
+body {
+  font-family: var(--font-sans);
+  background:
+    radial-gradient(circle at top left, color-mix(in srgb, var(--focus-ring) 18%, transparent), transparent 32rem),
+    var(--color-bg);
+  color: var(--color-ink);
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+  text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  text-decoration-color: currentColor;
+}
+
+p,
+h1,
+h2,
+h3 {
+  margin-block-start: 0;
+}
+
+h1 {
+  max-inline-size: 11ch;
+  margin-block-end: var(--space-4);
+  font-size: clamp(3rem, 9vw, 7rem);
+  line-height: 0.92;
+  letter-spacing: -0.08em;
+}
+
+.lede {
+  max-inline-size: 42rem;
+  margin-block-end: var(--space-8);
+  color: var(--color-muted);
+  font-size: clamp(1rem, 2vw, 1.25rem);
+}
+
+.eyebrow {
+  margin-block-end: var(--space-4);
+  color: var(--color-muted);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.button {
+  display: inline-flex;
+  min-block-size: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  border: 1px solid var(--color-brand);
+  border-radius: var(--radius-pill);
+  background: var(--color-brand);
+  color: var(--color-brand-ink);
+  cursor: pointer;
+  font-weight: 800;
+  padding: 0 var(--space-6);
+  text-decoration: none;
+  transition: transform var(--motion-fast), opacity var(--motion-fast);
+}
+
+.button:hover {
+  transform: translateY(-1px);
+}
+
+.button[aria-busy="true"] {
+  cursor: wait;
+  opacity: 0.72;
+}
+
+.button-secondary {
+  background: transparent;
+  color: var(--color-ink);
+}
+
+.skip-link {
+  position: fixed;
+  inset-block-start: var(--space-4);
+  inset-inline-start: var(--space-4);
+  z-index: 10;
+  border-radius: var(--radius-pill);
+  background: var(--color-ink);
+  color: var(--color-bg);
+  padding: var(--space-2) var(--space-4);
+  transform: translateY(calc(-100% - var(--space-8)));
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}

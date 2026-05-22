@@ -1,0 +1,19 @@
+{
+  "name": "98d-native-starter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Blank 98D Native Stack starter: Bun, HTML, CSS, TypeScript, Web Components. No Vite. No Hono. No frontend framework.",
+  "scripts": {
+    "dev": "bun --hot src/server.ts",
+    "build": "bun build --target=bun --production --outdir=dist ./src/server.ts",
+    "start": "NODE_ENV=production bun dist/server.js",
+    "check": "bunx tsc --noEmit",
+    "test": "bun test",
+    "create:component": "bun scripts/create-component.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "latest"
+  }
+}

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+
+    <title>98D Native Starter</title>
+    <meta
+      name="description"
+      content="Blank 98D Native Stack starter: Bun, HTML, CSS, TypeScript, Web Components."
+    />
+
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+
+    <link rel="stylesheet" href="./styles/reset.css" />
+    <link rel="stylesheet" href="./styles/tokens.css" />
+    <link rel="stylesheet" href="./styles/base.css" />
+    <link rel="stylesheet" href="./styles/layout.css" />
+    <link rel="stylesheet" href="./styles/motion.css" />
+
+    <script type="module" src="./main.ts"></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#app-main">Skip to content</a>
+
+    <d98-app>
+      <header class="site-header" aria-label="Site header">
+        <a class="brand" href="/" data-route>
+          <span class="brand-mark" aria-hidden="true">98</span>
+          <span>98D Native</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/" data-route>Home</a>
+          <a href="/about" data-route>About</a>
+        </nav>
+      </header>
+
+      <main id="app-main" class="page-shell" tabindex="-1">
+        <section class="blank-card" aria-labelledby="page-title">
+          <p class="eyebrow">Blank starter</p>
+          <h1 id="page-title">Build native first.</h1>
+          <p class="lede">
+            Bun serves the app. HTML carries the document. CSS owns the design.
+            TypeScript adds behavior. Web Components own lifecycle islands.
+          </p>
+
+          <div class="action-row" aria-label="Starter actions">
+            <button class="button" type="button" data-action="ping-api">
+              Ping API
+            </button>
+            <a class="button button-secondary" href="/about" data-route>
+              Test route
+            </a>
+          </div>
+
+          <output class="api-output" data-api-output aria-live="polite"></output>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <small>No Vite. No Hono. No frontend framework.</small>
+      </footer>
+    </d98-app>
+
+    <noscript>
+      <p class="noscript-note">
+        This starter is HTML-first. The page still renders without JavaScript;
+        interactive behavior requires JavaScript.
+      </p>
+    </noscript>
+  </body>
+</html>
